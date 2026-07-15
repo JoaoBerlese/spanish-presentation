@@ -26,20 +26,22 @@ básquet. Elegido por ser exótico, poco conocido y con una historia graciosa.
 ## Restricciones de diseño (estilo "Presentation Zen")
 - **Poco texto por slide** (≈ ≤ 20 palabras). El texto que se habla va en el GUIÓN.
 - Un emoji o imagen fuerte por slide; nada de slides blancos aburridos.
-- ~10 slides, ~30 s cada uno = 5 minutos.
+- ~12 slides, ~25 s cada uno = 5 minutos.
 - Cada slide lleva una nota de tiempo `Restan: ~MM:SS` en los presenter notes.
 
-## Estructura (arco de 10 slides)
-1. Portada — título + promesa ("un deporte raro que empezó con un pato de verdad").
-2. ¿Qué es? — ecuestre, polo + básquet, 2 equipos de 4 jinetes.
+## Estructura (arco de 12 slides)
+1. Portada — título + promesa. *(img: ilustración Privatto)*
+2. ¿Qué es? — ecuestre, polo + básquet, 2 equipos de 4 jinetes. *(img: cinchada)*
 3. Gancho — "¿por qué se llama pato?" (pregunta, pausa).
 4. Revelación — porque se jugaba con un **pato vivo**.
-5. Historia — 1610, los gauchos, rancho contra rancho, sin reglas.
-6. Prohibido — siglo XIX, la Iglesia y el gobierno lo prohíben.
-7. Modernización — años 1930, reglas + pelota de cuero con asas.
-8. Deporte Nacional — 1953, decreto de Perón. 🇦🇷
-9. Cómo se juega hoy — el aro, la cinchada, los goles.
-10. Cierre — vocabulario + "¿jugarías vos?" + ¡Gracias!
+5. Historia — 1610, los gauchos en la pampa. *(img: Molina Campos)*
+6. De rancho a rancho — ganaba quien lo llevaba a su casa. *(img: pintura gauchos)*
+7. Prohibido — siglo XIX, la Iglesia y el gobierno lo prohíben. *(img: histórica B&N)*
+8. Modernización — años 1930, pelota de cuero con asas. *(img: pelota-asas)*
+9. Deporte Nacional — 1953, decreto de Perón. *(img: logo + sello)* 🇦🇷
+10. Cómo se juega hoy — aro, brazo estirado, la cinchada. *(img: aro-lanzamiento)*
+11. No es fácil — habilidad/peligro: levantar el pato del suelo. *(img: recogida vertical)*
+12. Cierre — "¿jugarías vos?" + ¡Gracias!
 
 ## Entregables
 - `slides/el-pato.md` — el deck (Marp).

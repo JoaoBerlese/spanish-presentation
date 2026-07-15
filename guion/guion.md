@@ -41,14 +41,23 @@
 
 ### 5 · La historia (1610)
 > Esto es muy antiguo: ya en **1610** los **gauchos** lo jugaban en la pampa.
-> Era rancho contra rancho, sin reglas… y bastante **violento**.
 > "Gaucho" es el vaquero de la pampa; la palabra también la usamos en el sur de Brasil.
+> En esa época no había reglas.
 
 🔊 *mil seiscientos diez* · *gaucho → "gáu-cho"*
 
 ---
 
-### 6 · Prohibido
+### 6 · De rancho a rancho
+> Se jugaba entre ranchos vecinos, a campo abierto.
+> Ganaba el que conseguía llevar el pato hasta su casa… ¡a veces a **leguas** de distancia!
+> Se imaginan: muchos jinetes a todo galope, sin reglas. Era **muy bruto**.
+
+🔊 *leguas → "lé-guas"* · *bruto → "brú-to"*
+
+---
+
+### 7 · Prohibido
 > Y acá viene otro dato curioso: el pato **estuvo prohibido**.
 > En el siglo XIX, la Iglesia y el gobierno lo prohibieron, porque era **demasiado peligroso**:
 > había muchas caídas y accidentes con los caballos.
@@ -57,7 +66,7 @@
 
 ---
 
-### 7 · Llegan las reglas
+### 8 · Llegan las reglas
 > Recién en los **años 30** alguien ordenó el juego y le puso reglas.
 > Por suerte para el pato, cambiaron el animal por una **pelota de cuero con asas**,
 > unas manijas para agarrarla. Y se inspiraron en el **polo**.
@@ -66,24 +75,34 @@
 
 ---
 
-### 8 · Deporte Nacional (1953)
+### 9 · Deporte Nacional (1953)
 > ¿Y saben qué? En **1953**, Argentina lo declaró su **Deporte Nacional**, por decreto.
 > Sí: el deporte nacional de Argentina **no es el fútbol**… es el pato.
+> Hasta tiene su logo oficial y su propio **sello postal**.
 
-🔊 *mil novecientos cincuenta y tres*
+🔊 *mil novecientos cincuenta y tres* · *sello → "sé-sho"*
 
 ---
 
-### 9 · Cómo se juega hoy
+### 10 · Cómo se juega hoy
 > Hoy el juego es más seguro. Hay que meter la pelota dentro de un **aro** vertical.
-> Lo más lindo es la **"cinchada"**: dos jinetes tiran de la pelota, cada uno para su lado.
-> Gana el equipo que hace más **goles**.
+> Una regla curiosa: se lleva el pato con el **brazo estirado**, ofreciéndolo, para que el rival pueda agarrarlo.
+> Y cuando dos jinetes tiran de la pelota, cada uno para su lado, eso es la **cinchada**.
 
 🔊 *aro → "á-ro"* · *cinchada → "sin-chá-da"*
 
 ---
 
-### 10 · Cierre
+### 11 · No es fácil
+> Y no crean que es fácil: hoy son **atletas de verdad**.
+> Tienen que levantar el pato **del suelo**… ¡a puro galope, colgados del caballo!
+> Impresiona verlos.
+
+🔊 *galope → "ga-ló-pe"* · *del suelo → "del sué-lo"*
+
+---
+
+### 12 · Cierre
 > Así que ahí lo tienen: el pato, un deporte a caballo que empezó con un pato de verdad,
 > estuvo prohibido, y hoy es el orgullo nacional argentino.
 > Y ahora les pregunto: **¿y vos? ¿Jugarías al pato?**
@@ -103,4 +122,5 @@
 | el aro | o aro / cesto |
 | las asas | as alças |
 | la cinchada | a disputa puxando a bola |
+| el brazo estirado | o braço esticado |
 | prohibido | proibido |

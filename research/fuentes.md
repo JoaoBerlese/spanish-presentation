@@ -16,10 +16,14 @@
 - Argentina.gob.ar — El Pato: https://www.argentina.gob.ar/pais/pato
 - Diario del Viajero: https://www.diariodelviajero.com/america/el-pato-el-deporte-nacional-de-la-argentina
 
-## Imágenes sugeridas (Wikimedia Commons — licencias libres)
-> Buscar en https://commons.wikimedia.org con "Pato (sport)" o "Juego del pato".
-> Descargar a `assets/` y referenciar localmente en los slides, p. ej.:
-> `![bg right:40% cover](../assets/pato-partido.jpg)`
-- Partido de pato actual (jinetes disputando la pelota / la "cinchada").
-- Grabado antiguo / gauchos jugando al pato.
-- Un aro con la pelota de cuero de asas.
+## Imágenes
+Se usan **imágenes propias** aportadas por el usuario, guardadas en `assets/`
+(normalizadas a `.jpg`, salvo el logo en `.png`). El inventario completo, con
+descripción y uso sugerido de cada una, está en **`research/catalogo-imagenes.md`**.
+
+Colocadas en el deck hasta ahora:
+- `assets/pato-ilustracion-privatto.jpg` → portada
+- `assets/pato-historico-bn.jpg` → slide "prohibido"
+
+Créditos pendientes (agregar una línea al cierre cuando se cierre la selección):
+Molina Campos (1934), "Privatto", Marcos Cerdeira (marca de agua), sello Casa de Moneda 1993.

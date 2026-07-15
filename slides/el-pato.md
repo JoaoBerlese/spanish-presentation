@@ -4,21 +4,22 @@ theme: pato
 paginate: true
 html: true
 title: El Pato — el deporte nacional de Argentina
-author: João Berlese
+author: Juan Berlese
 description: Presentación de español (Fisk, Módulo 2) sobre el pato, el deporte nacional argentino.
 ---
 
 <!-- _class: title -->
+![bg right:44% cover](../assets/pato-ilustracion-privatto.jpg)
 <div class="eyebrow">Español · Módulo 2 · Fisk</div>
 
 # El Pato
 
 ## El deporte más argentino<br>(y más raro) que quizás no conocés 🐴
 
-<div class="firma">por João Berlese</div>
+<div class="firma">por Juan Berlese</div>
 
 <!--
-Restan: ~5:00 (30s)
+Restan: ~5:00 (20s)
 
 - Enganchar: "les voy a contar de un deporte que se juega a caballo…"
 - "…y que empezó, de verdad, con un pato vivo." Dejar la promesa en el aire.
@@ -28,6 +29,7 @@ Restan: ~5:00 (30s)
 ---
 
 <!-- _class: center -->
+![bg right:40% cover](../assets/pato-cinchada.jpg)
 # ¿Qué es el pato?
 
 Un deporte **ecuestre**: se juega **a caballo** 🐎
@@ -37,11 +39,11 @@ Mezcla de **polo** y **básquet**
 **Dos equipos** de **cuatro jinetes**
 
 <!--
-Restan: ~4:30 (35s)
+Restan: ~4:40 (30s)
 
 - ecuestre = a cavalo; jinete = quem monta.
 - "Imaginen básquet… pero todos arriba de un caballo."
-- No leer el slide: explicarlo con las manos.
+- La foto es "la cinchada": dos jinetes tirando del pato (lo explico al final).
 -->
 
 ---
@@ -52,7 +54,7 @@ Restan: ~4:30 (35s)
 # ¿Por qué se llama<br>"el pato"? 🦆
 
 <!--
-Restan: ~3:55 (20s)
+Restan: ~4:10 (15s)
 
 - Pregunta directa a la clase. Pausa. Dejar que piensen.
 - "¿Alguien se imagina por qué?"
@@ -66,7 +68,7 @@ Restan: ~3:55 (20s)
 <div class="lead">Un pato vivo, metido en una canasta. En serio.</div>
 
 <!--
-Restan: ~3:35 (30s)
+Restan: ~3:55 (30s)
 
 - Este es EL momento gracioso. Bajar la voz antes, subir en "pato de verdad".
 - "Sí… un pato vivo. Ganaba el equipo que lo llevaba a su rancho."
@@ -75,24 +77,44 @@ Restan: ~3:35 (30s)
 ---
 
 <!-- _class: center -->
+![bg right:42% cover](../assets/pato-gauchos-molina-campos.jpg)
 <div class="anio">1610</div>
 
 # Los gauchos ya lo jugaban
 
-Rancho contra rancho 🏇
-Sin reglas · muy **violento**
+En la **pampa** 🌾 · sin reglas
 
 <!--
-Restan: ~3:05 (35s)
+Restan: ~3:25 (25s)
 
 - 1610: primera crónica, en Buenos Aires.
 - "gaucho" = el vaquero de la pampa; palabra que también usamos en el sur de Brasil.
-- Contexto: no había reglas, se lastimaban.
+- La imagen es una pintura de Molina Campos (1934).
+-->
+
+---
+
+<!-- _class: center -->
+![bg left:40% cover](../assets/pato-gauchos-pintura.jpg)
+<div class="eyebrow">Así se jugaba</div>
+
+# De rancho<br>a rancho
+
+Ganaba el que llevaba el pato a su casa 🏇
+¡A veces a **leguas** de distancia!
+
+<!--
+Restan: ~3:00 (25s)
+
+- Partidas entre ranchos vecinos, a campo abierto.
+- "legua" ~ 5 km. Podían ser kilómetros: por eso era tan bruto.
+- Conecta con lo violento → el próximo slide.
 -->
 
 ---
 
 <!-- _class: statement -->
+![bg right:40% cover](../assets/pato-historico-bn.jpg)
 <div class="eyebrow">Dato curioso</div>
 
 # Estuvo<br><span class="destacado">prohibido</span>
@@ -100,7 +122,7 @@ Restan: ~3:05 (35s)
 <div class="lead">En el siglo XIX, la Iglesia y el gobierno lo prohibieron: era demasiado peligroso.</div>
 
 <!--
-Restan: ~2:30 (25s)
+Restan: ~2:35 (25s)
 
 - "¿Un deporte prohibido? Sí." Tono de complicidad.
 - Peligroso: caídas, jinetes pisados por los caballos.
@@ -109,6 +131,7 @@ Restan: ~2:30 (25s)
 ---
 
 <!-- _class: center -->
+![bg right:40% cover](../assets/pato-pelota-asas.jpg)
 <div class="eyebrow">Años 1930</div>
 
 # Llegaron las reglas
@@ -118,42 +141,68 @@ Cambiaron el **pato vivo** por una<br>**pelota de cuero con asas** ⚽
 Inspirado en el **polo**
 
 <!--
-Restan: ~2:05 (30s)
+Restan: ~2:10 (30s)
 
 - Alberto del Castillo Posse ordenó el juego (nombre difícil: se puede omitir).
-- Aquí se salvó el pato: pelota de cuero con seis asas para agarrar.
+- La foto muestra el "pato" de hoy: pelota de cuero con seis asas para agarrar.
 -->
 
 ---
 
 <!-- _class: curioso -->
-<div class="anio">1953</div>
+<div class="eyebrow">1953 · decreto de Perón</div>
 
-# Deporte Nacional<br>de la Argentina 🇦🇷
+# Deporte Nacional 🇦🇷
 
-<div class="lead">Declarado oficial por decreto. Sí: el deporte nacional argentino es este.</div>
+<div class="logos-1953">
+  <img src="../assets/pato-logo-federacion.png" alt="Logo Federación Argentina de Pato">
+  <img src="../assets/pato-sello-1993.jpg" alt="Sello postal argentino de 1993">
+</div>
+
+<div class="lead">Sí: el deporte nacional argentino no es el fútbol… es el pato.</div>
 
 <!--
-Restan: ~1:35 (25s)
+Restan: ~1:40 (30s)
 
-- El remate del dato sorpresa: no es el fútbol, es el pato.
+- El remate del dato sorpresa.
 - Decreto de 1953 (Perón). Ley que lo confirma en 2017.
+- Hasta tiene su logo oficial y un sello postal (1993).
 -->
 
 ---
 
 <!-- _class: center -->
+![bg right:42% cover](../assets/pato-aro-lanzamiento.jpg)
 # ¿Cómo se juega hoy?
 
 Meter la pelota en un **aro** vertical 🎯
-Los dos equipos se pelean la pelota: **la cinchada**
-Gana el que hace más **goles**
+Se lleva el pato con el **brazo estirado**
+Pelearse la pelota es **la cinchada**
 
 <!--
-Restan: ~1:10 (35s)
+Restan: ~1:10 (30s)
 
 - aro = argola/cesto vertical, a ~2,4 m.
-- la cinchada: el momento en que dos jinetes tiran de la pelota, cada uno para su lado. Lo más vistoso.
+- regla curiosa: hay que ofrecer el pato con el brazo estirado, para que el rival pueda agarrarlo.
+- la cinchada: dos jinetes tiran de la pelota, cada uno para su lado. Lo más vistoso.
+-->
+
+---
+
+<!-- _class: center -->
+![bg right:44% cover](../assets/pato-recogida-vertical.jpg)
+<div class="eyebrow">No es para cualquiera</div>
+
+# Hay que ser<br>muy hábil
+
+Se levanta el pato **del suelo**…
+¡a puro **galope**! 😅
+
+<!--
+Restan: ~0:40 (20s)
+
+- Hoy son atletas de verdad: se estiran, se cuelgan del caballo.
+- Se juega al límite. Por eso impresiona.
 -->
 
 ---
@@ -164,7 +213,7 @@ Restan: ~1:10 (35s)
 ## ¡Muchas gracias!
 
 <!--
-Restan: ~0:35 (35s)
+Restan: ~0:20 (20s)
 
 - Cerrar con la pregunta al voseo (guiño al profe uruguayo).
 - Repaso rápido de 3 palabras: jinete, ecuestre, la cinchada.

@@ -29,6 +29,24 @@ bin/build    # exportar a HTML, PDF y PPTX en build/
 > Requer Node + `npx` (usa `@marp-team/marp-cli` sob demanda, sem instalar nada global)
 > e o Google Chrome para exportar PDF/PPTX. Ajuste `CHROME_PATH` no `bin/build` se necessário.
 
+## Adicionar suas próprias imagens
+
+1. **Salve a imagem em `assets/`** (ex.: `assets/mi-foto.jpg`). Prefira licenças
+   livres: Wikimedia Commons, Unsplash, Pexels. Evite imagens remotas (URL): quebram
+   o PDF/PPTX.
+2. **No slide** (`slides/el-pato.md`), logo depois do `<!-- _class: ... -->`, ponha:
+   ```markdown
+   ![bg right:42% cover](../assets/mi-foto.jpg)
+   ```
+   - `bg` = fundo · `right:42%` = ocupa 42% à direita (pode ser `left`, ou mudar o %).
+   - `cover` = preenche recortando · `contain` = mostra a imagem inteira.
+3. **Se for CC BY**, some o crédito na linha do slide de cierre e anote em
+   `research/fuentes.md` (qual foto → qual slide).
+4. Rode `bin/build` e **cheque o PDF** (é mais rígido que o HTML).
+
+> As fotos atuais estão em `assets/pato-*.jpg`. Para trocar uma, basta apontar o
+> `![bg ...]` para outro arquivo — ou substituir o arquivo mantendo o mesmo nome.
+
 ## Para apresentar
 - **Ensaiar** com `guion/guion.md`.
 - **Apresentar** abrindo `build/el-pato.html` (tecla `F` = tela cheia; setas navegam).
