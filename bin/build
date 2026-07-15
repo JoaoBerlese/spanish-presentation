@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Exporta el deck a HTML, PDF y PPTX en build/.
+# Uso: bin/build
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+
+DECK="slides/el-pato.md"
+OUT="build"
+MARP=(npx --yes @marp-team/marp-cli@latest)
+
+# Chrome para exportar PDF/PPTX (ajustá la ruta si hace falta).
+export CHROME_PATH="${CHROME_PATH:-/usr/bin/google-chrome}"
+
+mkdir -p "$OUT"
+
+echo "→ HTML"
+"${MARP[@]}" "$DECK" --html -o "$OUT/el-pato.html"
+
+echo "→ PDF"
+"${MARP[@]}" "$DECK" --pdf --allow-local-files -o "$OUT/el-pato.pdf"
+
+echo "→ PPTX (para Google Slides / PowerPoint)"
+"${MARP[@]}" "$DECK" --pptx --allow-local-files -o "$OUT/el-pato.pptx"
+
+echo "✓ Listo. Archivos en $OUT/"

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Previsualiza el deck en el navegador con recarga automática.
+# Uso: bin/serve   → abre http://localhost:8080
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+exec npx --yes @marp-team/marp-cli@latest --server slides/

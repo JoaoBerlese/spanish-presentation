@@ -1,0 +1,107 @@
+/* @theme pato */
+@import 'default';
+
+:root {
+  --celeste: #75AADB;   /* celeste argentino */
+  --celeste-2: #3f7cc0;
+  --crema: #FBF7EE;
+  --tinta: #22303c;
+  --cuero: #A9663B;     /* cuero / gaucho */
+  --sol: #F4C13C;       /* dorado pampa */
+}
+
+section {
+  background-color: var(--crema);
+  color: var(--tinta);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  font-size: 30px;
+  line-height: 1.4;
+  padding: 64px 76px;
+}
+
+section h1 {
+  font-size: 2.25em;
+  line-height: 1.05;
+  color: var(--celeste-2);
+  margin: 0 0 .35em;
+  font-weight: 800;
+}
+section h2 {
+  font-size: 1.25em;
+  color: var(--cuero);
+  font-weight: 600;
+  margin: 0 0 .3em;
+}
+section p { margin: .3em 0; }
+section strong { color: var(--cuero); font-weight: 700; }
+section a { color: var(--celeste-2); }
+section::after { color: rgba(34,48,60,.45); font-size: .5em; }
+
+/* ---- helpers ---- */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .5em;
+  font-weight: 700;
+  color: var(--cuero);
+  margin-bottom: .6em;
+}
+.lead {
+  font-size: .8em;
+  color: rgba(34,48,60,.82);
+  margin-top: .7em;
+  max-width: 21em;
+}
+.firma { margin-top: 1.3em; font-size: .6em; color: rgba(34,48,60,.7); }
+.destacado { color: var(--cuero); }
+.anio {
+  font-size: 3.4em;
+  font-weight: 900;
+  color: var(--sol);
+  line-height: .9;
+  -webkit-text-stroke: 2px var(--cuero);
+}
+
+/* ---- vertical centering for hero-style slides ---- */
+section.center, section.title, section.curioso, section.statement, section.cierre {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+section.center, section.title, section.curioso, section.cierre { align-items: center; text-align: center; }
+section.center .lead, section.center .eyebrow { margin-left: auto; margin-right: auto; }
+
+/* ---- portada ---- */
+section.title {
+  background: linear-gradient(135deg, var(--celeste) 0%, #9cc4e6 55%, var(--crema) 130%);
+}
+section.title h1 { color: #0f2233; font-size: 3.4em; }
+section.title h2 { color: #143247; font-weight: 600; }
+section.title .eyebrow { color: #0f3350; }
+
+/* ---- slide "curioso" (el gancho gracioso) ---- */
+section.curioso {
+  background: radial-gradient(120% 120% at 20% 0%, var(--sol) 0%, #efb02f 60%, #e59d1f 100%);
+  color: #3a2410;
+}
+section.curioso h1 { color: #3a2410; font-size: 2.7em; }
+section.curioso .destacado { color: #7a1f12; }
+section.curioso .lead { color: #4a3316; margin-left: auto; margin-right: auto; }
+section.curioso .eyebrow { color: #7a3510; }
+section.curioso .anio { color: #fff; -webkit-text-stroke: 2px #7a1f12; }
+
+/* ---- statement (una frase fuerte, a la izquierda) ---- */
+section.statement { align-items: flex-start; text-align: left; }
+section.statement h1 { font-size: 3em; }
+
+/* ---- vocabulario ---- */
+section.vocab ul { list-style: none; padding: 0; columns: 2; column-gap: 52px; font-size: .82em; }
+section.vocab li { margin: 0 0 .55em; break-inside: avoid; }
+
+/* ---- cierre ---- */
+section.cierre {
+  background: linear-gradient(135deg, var(--celeste-2), var(--celeste));
+  color: #fff;
+}
+section.cierre h1 { color: #fff; font-size: 2.8em; }
+section.cierre h2 { color: rgba(255,255,255,.92); }
