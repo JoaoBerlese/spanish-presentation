@@ -164,8 +164,8 @@ Restan: ~2:10 (30s)
 # Deporte Nacional 🇦🇷
 
 <div class="logos-1953">
-  <img src="../assets/pato-logo-federacion.png" alt="Logo Federación Argentina de Pato">
-  <img src="../assets/pato-sello-1993.jpg" alt="Sello postal argentino de 1993">
+  <div class="card"><img src="../assets/pato-logo-federacion.png" alt="Logo Federación Argentina de Pato"></div>
+  <div class="card"><img src="../assets/pato-sello-1993.jpg" alt="Sello postal argentino de 1993" class="zoom"></div>
 </div>
 
 <div class="lead">Sí: el deporte nacional argentino no es el fútbol… es el pato.</div>
