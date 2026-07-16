@@ -180,13 +180,18 @@ Restan: ~1:40 (30s)
 
 ---
 
-<!-- _class: center -->
-![bg right:42% cover](../assets/pato-aro-lanzamiento.jpg)
+<!-- _class: juega -->
+<img class="foto" src="../assets/pato-aro-lanzamiento.jpg" alt="Jinete lanzando el pato al aro">
+
+<div class="txt">
+
 # ¿Cómo se juega hoy?
 
 Meter la pelota en un **aro** vertical 🎯
 Se lleva el pato con el **brazo estirado**
 Pelearse la pelota es **la cinchada**
+
+</div>
 
 <!--
 Restan: ~1:10 (30s)

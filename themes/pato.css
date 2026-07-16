@@ -148,3 +148,10 @@ section.dramatico .eyebrow { color: #f3d9a6; }
 section.dramatico h1 { color: #fff; font-size: 3em; line-height: 1.02; margin: 0; }
 section.dramatico h1 .ban { color: #f4c13c; }
 section.dramatico .lead { color: rgba(255,255,255,.92); max-width: 26em; margin-top: .5em; }
+
+/* slide "juega": imagen a la izquierda con encuadre controlado (object-position) */
+section.juega { display: flex; flex-direction: row; padding: 0; }
+section.juega .foto { width: 52%; height: 100%; object-fit: cover; object-position: 30% center; display: block; }
+section.juega .txt { width: 48%; box-sizing: border-box; padding: 54px 58px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+section.juega .txt p { font-size: .92em; line-height: 1.36; text-wrap: pretty; }
+section.juega .txt h1 { text-wrap: balance; }
