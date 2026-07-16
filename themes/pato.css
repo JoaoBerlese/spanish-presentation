@@ -110,3 +110,17 @@ section.cierre h2 { color: rgba(255,255,255,.92); }
 /* logo + sello del slide "1953" */
 .logos-1953 { display: flex; gap: 40px; align-items: center; justify-content: center; margin: 22px 0 6px; }
 .logos-1953 img { height: 180px; width: auto; background: #fff; border-radius: 10px; padding: 12px; box-shadow: 0 8px 20px rgba(58,36,16,.28); }
+
+/* slide con foto a sangre completa (full-bleed) + panel de lectura */
+section.foto-hero { display: flex; flex-direction: column; justify-content: flex-end; padding: 54px 56px; }
+section.foto-hero .panel {
+  background: rgba(18,26,34,.72);
+  backdrop-filter: blur(2px);
+  color: #fff;
+  border-radius: 14px;
+  padding: 22px 30px;
+  max-width: 76%;
+}
+section.foto-hero .panel h1 { color: #fff; font-size: 1.95em; margin: 0 0 .12em; }
+section.foto-hero .panel p { margin: 0; font-size: .86em; color: rgba(255,255,255,.95); }
+section.foto-hero .panel strong { color: #ffd97a; }

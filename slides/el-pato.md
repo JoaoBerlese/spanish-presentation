@@ -28,15 +28,16 @@ Restan: ~5:00 (20s)
 
 ---
 
-<!-- _class: center -->
-![bg right:40% cover](../assets/pato-cinchada.jpg)
+<!-- _class: foto-hero -->
+![bg cover](../assets/pato-cinchada.jpg)
+
+<div class="panel">
+
 # ¿Qué es el pato?
 
-Un deporte **ecuestre**: se juega **a caballo** 🐎
+Un deporte **ecuestre** 🐎 — mezcla de **polo** y **básquet** — con **dos equipos de cuatro jinetes**.
 
-Mezcla de **polo** y **básquet**
-
-**Dos equipos** de **cuatro jinetes**
+</div>
 
 <!--
 Restan: ~4:40 (30s)
