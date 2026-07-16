@@ -132,3 +132,17 @@ section.obra-hero .panel h1 { color: #ffd97a; font-size: 2.5em; line-height: 1; 
 section.obra-hero .panel p { margin: 0; font-size: .84em; color: rgba(255,255,255,.95); }
 section.obra-hero .panel strong { color: #ffd97a; }
 section.obra-hero .panel .cred { display: block; margin-top: .8em; font-size: .62em; font-style: italic; color: rgba(255,255,255,.72); }
+
+/* slide "dramatico": foto B&N a sangre completa + texto sobre degradado */
+section.dramatico { display: flex; flex-direction: column; justify-content: flex-end; padding: 56px 64px; color: #fff; }
+section.dramatico .scrim {
+  position: absolute; inset: 0; z-index: 0;
+  background:
+    linear-gradient(90deg, rgba(6,8,10,.92) 0%, rgba(6,8,10,.6) 30%, rgba(6,8,10,.12) 58%, rgba(6,8,10,0) 78%),
+    linear-gradient(0deg, rgba(6,8,10,.55) 0%, rgba(6,8,10,0) 38%);
+}
+section.dramatico > *:not(.scrim) { position: relative; z-index: 1; text-shadow: 0 2px 14px rgba(0,0,0,.55); }
+section.dramatico .eyebrow { color: #f3d9a6; }
+section.dramatico h1 { color: #fff; font-size: 3em; line-height: 1.02; margin: 0; }
+section.dramatico h1 .ban { color: #f4c13c; }
+section.dramatico .lead { color: rgba(255,255,255,.92); max-width: 26em; margin-top: .5em; }

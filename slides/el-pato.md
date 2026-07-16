@@ -119,11 +119,14 @@ Restan: ~3:00 (25s)
 
 ---
 
-<!-- _class: statement -->
-![bg right:40% cover](../assets/pato-historico-bn.jpg)
+<!-- _class: dramatico -->
+![bg cover grayscale:1 brightness:.97 contrast:1.12](../assets/pato-historico-bn.jpg)
+
+<div class="scrim"></div>
+
 <div class="eyebrow">Dato curioso</div>
 
-# Estuvo<br><span class="destacado">prohibido</span>
+# Estuvo<br><span class="ban">prohibido</span>
 
 <div class="lead">En el siglo XIX, la Iglesia y el gobierno lo prohibieron: era demasiado peligroso.</div>
 
