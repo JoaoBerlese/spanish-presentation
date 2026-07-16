@@ -124,3 +124,11 @@ section.foto-hero .panel {
 section.foto-hero .panel h1 { color: #fff; font-size: 1.95em; margin: 0 0 .12em; }
 section.foto-hero .panel p { margin: 0; font-size: .86em; color: rgba(255,255,255,.95); }
 section.foto-hero .panel strong { color: #ffd97a; }
+
+/* slide "obra-hero": pintura completa a pantalla + panel de texto sobre el cielo */
+section.obra-hero { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; padding: 46px 0 0 54px; }
+section.obra-hero .panel { background: rgba(26,30,24,.64); backdrop-filter: blur(2px); color: #fff; border-radius: 14px; padding: 20px 26px; max-width: 44%; }
+section.obra-hero .panel h1 { color: #ffd97a; font-size: 2.5em; line-height: 1; margin: 0 0 .1em; }
+section.obra-hero .panel p { margin: 0; font-size: .84em; color: rgba(255,255,255,.95); }
+section.obra-hero .panel strong { color: #ffd97a; }
+section.obra-hero .panel .cred { display: block; margin-top: .8em; font-size: .62em; font-style: italic; color: rgba(255,255,255,.72); }

@@ -77,13 +77,18 @@ Restan: ~3:55 (30s)
 
 ---
 
-<!-- _class: center -->
-![bg right:42% cover](../assets/pato-gauchos-molina-campos.jpg)
-<div class="anio">1610</div>
+<!-- _class: obra-hero -->
+![bg contain](../assets/pato-gauchos-molina-campos.jpg)
 
-# Los gauchos ya lo jugaban
+<div class="panel">
 
-En la **pampa** 🌾 · sin reglas
+# 1610
+
+Los **gauchos** ya lo jugaban en la **pampa** 🌾 — sin reglas.
+
+<span class="cred">Óleo de Florencio Molina Campos · 1934</span>
+
+</div>
 
 <!--
 Restan: ~3:25 (25s)
