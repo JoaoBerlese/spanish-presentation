@@ -140,7 +140,7 @@ Restan: ~2:35 (25s)
 ---
 
 <!-- _class: center -->
-![bg right:40% cover](../assets/pato-pelota-asas.jpg)
+![bg right:52% cover](../assets/pato-pelota-asas.jpg)
 <div class="eyebrow">Años 1930</div>
 
 # Llegaron las reglas
