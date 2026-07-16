@@ -101,12 +101,12 @@ Restan: ~3:25 (25s)
 ---
 
 <!-- _class: center -->
-![bg left:40% cover](../assets/pato-gauchos-pintura.jpg)
+![bg left:46% cover](../assets/pato-gauchos-pintura.jpg)
 <div class="eyebrow">Así se jugaba</div>
 
 # De rancho<br>a rancho
 
-Ganaba el que llevaba el pato a su casa 🏇
+Ganaba quien lo llevaba a su casa 🏇
 ¡A veces a **leguas** de distancia!
 
 <!--
